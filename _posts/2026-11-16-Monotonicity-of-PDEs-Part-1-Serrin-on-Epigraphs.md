@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Monotonicity of PDEs Part 1: Serrin’s overdetermined problems on epigraphs"
+title: "Monotonicity in Elliptic PDEs I: Serrin’s Problem on Epigraphs"
 description: "A quotient trick and a single high-power cutoff show that solutions of Serrin's overdetermined problem in any C^1 epigraph are monotone, which gives half-space rigidity up to dimension eight."
 permalink: /2026/11/16/Monotonicity-of-PDEs-Part-1-Serrin-on-Epigraphs.html
 ---

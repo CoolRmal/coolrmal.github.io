@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Monotonicity of PDEs Part 2: Converse of De Giorgi's Conjecture"
+title: "Monotonicity in Elliptic PDEs II: A Converse to De Giorgi’s Conjecture"
 description: "If the zero set of a bounded Allen–Cahn solution is an entire graph, the solution is monotone in every dimension; combined with Savin's theorem, it is one-dimensional up to dimension eight."
 permalink: /2026/11/16/Monotonicity-of-PDEs-Part-2-Converse-of-De-Giorgi.html
 ---
