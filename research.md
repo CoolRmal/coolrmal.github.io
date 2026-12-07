@@ -26,6 +26,40 @@ nav: research
 
 <div class="repo-grid">
 
+<div class="repo-card" id="mazya-refined-cauchy">
+  <h3 class="entry-title"><a href="https://github.com/CoolRmal/mazya-refined-cauchy" target="_blank" rel="noopener noreferrer">mazya-refined-cauchy</a></h3>
+  <p class="entry-meta">Lean 4 + Mathlib &middot; <span class="badge">registered</span> <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-07-000005&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-07-000005</a></p>
+  <p class="repo-description">
+    Formalizes two local uniqueness results related to Maz&rsquo;ya&rsquo;s Problem 5.3.
+    Suppose the Dirichlet data vanish to infinite order at a smooth boundary point
+    and the conormal derivative is bounded in absolute value by
+    <span class="math inline">$$h(r)$$</span> at distance <span class="math inline">$$r$$</span>
+    from that point. For homogeneous second-order elliptic equations in divergence form
+    with smooth, symmetric, uniformly elliptic leading coefficients and continuous
+    lower-order coefficients,
+    <span class="math inline">$$r\log(1/h(r))\to\infty$$</span> as
+    <span class="math inline">$$r\to0^+$$</span> forces the solution to vanish nearby.
+    For harmonic functions, under regularity assumptions on <span class="math inline">$$h$$</span>,
+    it suffices that <span class="math inline">$$\int_0^\varepsilon \log h(r)\,dr=-\infty$$</span>.
+  </p>
+</div>
+
+<div class="repo-card" id="transitive-operators">
+  <h3 class="entry-title"><a href="https://github.com/CoolRmal/transitive-operators" target="_blank" rel="noopener noreferrer">transitive-operators</a></h3>
+  <p class="entry-meta">Lean 4 + Mathlib &middot; <span class="badge">registered</span> <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-07-000002&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-07-000002</a></p>
+  <p class="repo-description">
+    A bounded operator is transitive if it has no nontrivial closed invariant subspace.
+    On the complex spaces <span class="math inline">$$c_0$$</span>,
+    <span class="math inline">$$\ell^p$$</span> and <span class="math inline">$$L^p[0,1]$$</span>
+    for <span class="math inline">$$1\le p\lt\infty$$</span>, proves that the possible spectra
+    of transitive operators are exactly the nonempty compact connected subsets of
+    <span class="math inline">$$\mathbb C$$</span>.
+    On each of these spaces, constructs an invertible transitive operator whose inverse
+    has a nontrivial closed invariant subspace. Also characterizes the norm closure of
+    the transitive operators on separable infinite-dimensional complex Hilbert spaces.
+  </p>
+</div>
+
 <div class="repo-card" id="bergman-weak-type">
   <h3 class="entry-title"><a href="https://github.com/CoolRmal/bergman-weak-type" target="_blank" rel="noopener noreferrer">bergman-weak-type</a></h3>
   <p class="entry-meta">Lean 4 + Mathlib &middot; <span class="badge">registered</span> <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-10-19-000019&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-10-19-000019</a></p>
